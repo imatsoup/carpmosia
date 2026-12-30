@@ -13,10 +13,11 @@
     noRot: true
   - type: IconSmooth
     key: stone
-    additionalKeys:
-    - doors
-    index: 0
-    base: stone
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ stone, doors ]
+      base: stone
+      index: 0
   - type: Icon
     state: full
   - type: Sprite
@@ -489,8 +490,11 @@
       - *SoundStoneBreak
   - type: IconSmooth
     key: stone
-    index: 0
-    base: stone
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ stone, doors ]
+      base: stone
+      index: 0
   - type: Icon
     sprite: Structures/Walls/stone-dirt.rsi
     state: full
@@ -507,6 +511,7 @@
     mask:
       AsteroidRock: AsteroidRockCoal
       WallRockChromite: WallRockChromiteCoal
+      WallRockBasalt: WallRockBasaltCoal # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandCoal
       WallRockSnow: WallRockSnowCoal
 
@@ -518,6 +523,7 @@
     mask:
       AsteroidRock: AsteroidRockGold
       WallRockChromite: WallRockChromiteGold
+      WallRockBasalt: WallRockBasaltGold # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandGold
       WallRockSnow: WallRockSnowGold
 
@@ -529,6 +535,7 @@
     mask:
       AsteroidRock: AsteroidRockDiamond
       WallRockChromite: WallRockChromiteDiamond
+      WallRockBasalt: WallRockBasaltDiamond # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandDiamond
       WallRockSnow: WallRockSnowDiamond
 
@@ -540,6 +547,7 @@
     mask:
       AsteroidRock: AsteroidRockPlasma
       WallRockChromite: WallRockChromitePlasma
+      WallRockBasalt: WallRockBasaltPlasma # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandPlasma
       WallRockSnow: WallRockSnowPlasma
 
@@ -551,6 +559,7 @@
     mask:
       AsteroidRock: AsteroidRockQuartz
       WallRockChromite: WallRockChromiteQuartz
+      WallRockBasalt: WallRockBasaltQuartz # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandQuartz
       WallRockSnow: WallRockSnowQuartz
 
@@ -562,6 +571,7 @@
     mask:
       AsteroidRock: AsteroidRockSilver
       WallRockChromite: WallRockChromiteSilver
+      WallRockBasalt: WallRockBasaltSilver # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandSilver
       WallRockSnow: WallRockSnowSilver
 
@@ -573,6 +583,7 @@
     mask:
       AsteroidRock: AsteroidRockTin
       WallRockChromite: WallRockChromiteTin
+      WallRockBasalt: WallRockBasaltTin # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandTin
       WallRockSnow: WallRockSnowTin
 
@@ -584,6 +595,7 @@
     mask:
       AsteroidRock: AsteroidRockUranium
       WallRockChromite: WallRockChromiteUranium
+      WallRockBasalt: WallRockBasaltUranium # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandUranium
       WallRockSnow: WallRockSnowUranium
 
@@ -595,6 +607,7 @@
     mask:
       AsteroidRock: AsteroidRockArtifactFragment
       WallRockChromite: WallRockChromiteArtifactFragment
+      WallRockBasalt: WallRockBasaltArtifactFragment # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandArtifactFragment
       WallRockSnow: WallRockSnowArtifactFragment
 
@@ -606,6 +619,7 @@
     mask:
       AsteroidRock: AsteroidRockSalt
       WallRockChromite: WallRockChromiteSalt
+      WallRockBasalt: WallRockBasaltSalt # Carpmosia-edit - Respritening
       WallRockSand: WallRockSandSalt
       WallRockSnow: WallRockSnowSalt
 

@@ -301,8 +301,8 @@
   id: SalvageStoreTechnologyDiskPKAModKits
   productEntity: TechnologyDiskPKAModKits
   icon:
-    sprite: Objects/Misc/module.rsi
-    state: rndmajordisk
+    sprite: Objects/Tools/upgrade.rsi
+    state: display
   cost:
     SalvageTicket: 1200
   categories:
@@ -320,4 +320,16 @@
   categories:
   - SalvageStoreFun
   conditions:
+  - !type:BuyerAccessCondition
+
+- type: listing
+  id: SalvageStoreWaterBottle
+  productEntity: DrinkMREFlask
+  cost:
+    SalvageTicket: 400
+  categories:
+  - SalvageStoreConsumables
+  conditions:
+  - !type:ListingLimitedStockCondition
+    stock: 2
   - !type:BuyerAccessCondition

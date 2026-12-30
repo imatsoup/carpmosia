@@ -2866,17 +2866,6 @@
   id: 417
   time: '2026-10-24T21:50:12.0000000+00:00'
   url: https://github.com/carpmosia/carpmosia/pull/663
-- author: CMuncey
-  changes:
-  - message: Added section to health analyzer ui to display the reagents present in
-      the patients bloodstream
-    type: Add
-  - message: Moved damage indicator list in the health analyzer ui to beside the new
-      reagent list (functionality was not changed)
-    type: Tweak
-  id: 418
-  time: '2026-11-08T21:21:41.0000000+00:00'
-  url: https://github.com/carpmosia/carpmosia/pull/384
 - author: pannocatto
   changes:
   - message: new gun loadout option for security officers and wardens, letting them
@@ -2943,4 +2932,87 @@
   id: 426
   time: '2026-11-17T20:53:17.0000000+00:00'
   url: https://github.com/carpmosia/carpmosia/pull/678
+- author: SnappingOpossum
+  changes:
+  - message: Changed space koi to use adjectives instead of numeric identifiers.
+    type: Tweak
+  id: 427
+  time: '2026-11-28T19:41:44.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/681
+- author: SnappingOpossum
+  changes:
+  - message: Pawesome stamps now show proper inhand sprites instead of errors.
+    type: Fix
+  id: 428
+  time: '2026-12-01T02:48:05.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/682
+- author: CDWimmer
+  changes:
+  - message: Ahelp intro message re-written to be less spooky
+    type: Tweak
+  id: 429
+  time: '2026-12-03T21:54:33.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/683
+- author: pannocatto
+  changes:
+  - message: half of the unready players now count towards the minimum ready threshold
+      for game presets rolling
+    type: Tweak
+  id: 430
+  time: '2026-12-08T06:28:17.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/679
+- author: theallllo & ch4rl1e
+  changes:
+  - message: Atmospherics beret
+    type: Add
+  id: 431
+  time: '2026-12-09T05:03:21.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/662
+- author: PixiePeace
+  changes:
+  - message: Added Cotton Puffs, a snack for moths
+    type: Add
+  - message: Added Cotton Puffs to snack vendor
+    type: Tweak
+  - message: Added Cotton Puffs to random snack spawner
+    type: Tweak
+  id: 432
+  time: '2026-12-10T00:20:14.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/680
+- author: space dragon
+  changes:
+  - message: Carp lighter
+    type: Add
+  id: 433
+  time: '2026-12-10T00:23:29.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/669
+- author: CDWimmer
+  changes:
+  - message: Water bottles now uncommonly spawn in scientist's lockers
+    type: Add
+  - message: MRE flasks can be purchased from the salvage store
+    type: Add
+  - message: Some water bottles may be found in Discount Dan's vendors.
+    type: Add
+  id: 434
+  time: '2026-12-17T22:38:04.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/652
+- author: SnappingOpossum
+  changes:
+  - message: Basalt has been brought back.
+    type: Add
+  - message: Bananium ore and anomalies have been brought back.
+    type: Add
+  - message: Many removed tiles have been partially readded.
+    type: Add
+  id: 435
+  time: '2026-12-28T03:09:29.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/689
+- author: SnappingOpossum
+  changes:
+  - message: Readded bananium savior statue, including its recipe.
+    type: Add
+  id: 436
+  time: '2026-12-28T23:56:06.0000000+00:00'
+  url: https://github.com/carpmosia/carpmosia/pull/691
 Order: -1
